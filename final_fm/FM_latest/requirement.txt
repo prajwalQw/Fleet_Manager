@@ -1,0 +1,12 @@
+PyQt5
+requests
+pandas
+python-dateutil
+numpy
+fastapi
+uvicorn
+mysql-connector
+dotenv
+cryptography
+sqlalchemy
+bcrypt

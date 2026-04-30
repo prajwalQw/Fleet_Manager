@@ -1,0 +1,5 @@
+id,task_id,task_name,task_type,status,assigned_device_id,assigned_device_ids,assigned_user_id,description,estimated_duration,actual_duration,created_at,started_at,completed_at,map_id,zone_ids,stop_ids,task_details
+1,TASK0001,xfchgjh,auditing,completed,1,1,,,,0,2026-04-30T14:35:21.605279,,2026-04-30T14:36:33.223708,31,,,"{""auditing_map_id"": ""31"", ""auditing_map_name"": ""Testing"", ""barcode"": """", ""initial_direction"": ""north""}"
+2,TASK0002,efgvh,auditing,completed,1,1,,,,1,2026-04-30T15:34:44.359767,2026-04-30T15:34:56.491438,2026-04-30T15:35:45.692501,32,,,"{""auditing_map_id"": ""32"", ""auditing_map_name"": ""Testing2"", ""barcode"": """", ""initial_direction"": ""north""}"
+3,TASK0003,task,auditing,completed,1,1,,,,1,2026-04-30T15:57:59.142962,2026-04-30T15:58:21.800682,2026-04-30T15:59:21.284444,32,,,"{""auditing_map_id"": ""32"", ""auditing_map_name"": ""Testing2"", ""barcode"": """", ""initial_direction"": ""north""}"
+4,TASK0004,task2,auditing,pending,1,1,,,,,2026-04-30T16:00:49.578622,,,32,,,"{""auditing_map_id"": ""32"", ""auditing_map_name"": ""Testing2"", ""barcode"": """", ""initial_direction"": ""north""}"
